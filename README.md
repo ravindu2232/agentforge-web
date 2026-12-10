@@ -7,9 +7,9 @@ Describe an app, and AgentForge interviews you, turns the answers into a
 traceable specification, writes the application, drives a real browser over
 every journey, repairs what fails, and ships it to the cloud.
 
-- **Product source:** https://github.com/Ravindu200232/RP-SE-009
-- **Windows installer:** `AgentForgeSetup.exe`, the newest release of https://github.com/Ravindu200232/agentforge-releases
-- **Mac (Apple Silicon) DMG:** https://github.com/Ravindu200232/agentforge-releases/releases/download/v1.0.7-mac/AgentForge-1.0.7-mac-arm64.dmg
+- **Product source:** https://github.com/ravindu2232/agentforge-studio
+- **Windows installer:** `AgentForgeSetup.exe`, the newest release of https://github.com/ravindu2232/agentforge-releases
+- **Mac (Apple Silicon) DMG:** https://github.com/ravindu2232/agentforge-releases/releases/download/v1.0.8-mac/AgentForge-1.0.8-mac-arm64.dmg
 
 ## Running it
 

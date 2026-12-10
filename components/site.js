@@ -17,14 +17,14 @@ const BASE = process.env.NEXT_PUBLIC_BASE_PATH || ''
 export const asset = (path) => `${BASE}${path}`
 
 export const REPO = {
-  owner: 'Ravindu200232',
+  owner: 'ravindu2232',
   name: 'agentforge-web',
-  product: 'RP-SE-009',
+  product: 'agentforge-studio',
 }
 
 export const INSTALLER = 'AgentForgeSetup.exe'
-export const WINDOWS_VERSION = '1.0.7'
-export const MAC_VERSION = '1.0.7'
+export const WINDOWS_VERSION = '1.0.8'
+export const MAC_VERSION = '1.0.8'
 
 // The installer is released beside the application it installs, not beside
 // this website: the public agentforge-releases repository carries both, and
